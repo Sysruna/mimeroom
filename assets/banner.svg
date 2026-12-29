@@ -1,20 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="mimeroom banner">
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="mimeroom - Engine-Agnostic Avatar Stage, Visemes &amp; Presence Cues">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="bg-mimeroom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#0A1120"/>
+      <stop offset="100%" stop-color="#070D19"/>
     </linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#EC4899"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+    <linearGradient id="acc-mimeroom" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
     </linearGradient>
+    <radialGradient id="glowL-mimeroom" cx="18%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR-mimeroom" cx="90%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-mimeroom" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-opacity="0.42" stroke-width="1"/>
+    </pattern>
   </defs>
-  <rect width="960" height="240" rx="16" fill="url(#bg)"/>
-  <rect x="0" y="0" width="960" height="4" fill="url(#ac)"/>
-  <circle cx="840" cy="120" r="88" fill="#EC4899" opacity="0.12"/>
-  <circle cx="840" cy="120" r="54" fill="#EC4899" opacity="0.18"/>
-  <text x="56" y="82" fill="#EC4899" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="600" letter-spacing="2">SYSRUNA / MIMEROOM · :8804</text>
-  <text x="56" y="138" fill="#F8FAFC" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="52" font-weight="700">mimeroom</text>
-  <text x="56" y="178" fill="#94A3B8" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="18">Lightweight avatar stage, viseme timeline, and session cue coordinator</text>
-  <text x="56" y="210" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">Apache-2.0 · Contracts 0.2.2 · MCP / HTTP · Standalone &amp; EreOn MSA Ready</text>
+
+  <rect width="1280" height="340" rx="18" fill="url(#bg-mimeroom)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#grid-mimeroom)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#glowL-mimeroom)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#glowR-mimeroom)"/>
+  <rect x="1.5" y="1.5" width="1277" height="337" rx="17" fill="none" stroke="url(#acc-mimeroom)" stroke-opacity="0.35" stroke-width="2"/>
+
+  <g transform="translate(64, 58)">
+    <rect width="224" height="224" rx="28" fill="#0B1324" stroke="url(#acc-mimeroom)" stroke-opacity="0.58" stroke-width="2"/>
+    <circle cx="112" cy="112" r="82" fill="#3B82F6" fill-opacity="0.06"/>
+    <g transform="translate(52, 52)">
+      <circle cx="60" cy="40" r="22" fill="none" stroke="#3B82F6" stroke-width="5"/><path d="M24 98 C24 76 38 66 60 66 C82 66 96 76 96 98" fill="none" stroke="#A855F7" stroke-width="5" stroke-linecap="round"/><path d="M46 44 C52 50 68 50 74 44" fill="none" stroke="#38BDF8" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g transform="translate(340, 62)">
+    <rect width="366" height="28" rx="6" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-opacity="0.42"/>
+    <text x="14" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#3B82F6">SYSRUNA STACK · ORCHESTRATION &amp; STAGE</text>
+  </g>
+
+  <text x="340" y="156" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">mimeroom</text>
+  <text x="340" y="204" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#94A3B8">Engine-Agnostic Avatar Stage, Visemes &amp; Presence Cues</text>
+
+  <g>
+    <g transform="translate(340, 246)">
+      <rect width="143" height="30" rx="15" fill="#0F172A" fill-opacity="0.92" stroke="#3B82F6" stroke-opacity="0.48" stroke-width="1.2"/>
+      <text x="71.5" y="20" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">Viseme Timeline</text>
+    </g>
+    <g transform="translate(493, 246)">
+      <rect width="127" height="30" rx="15" fill="#0F172A" fill-opacity="0.92" stroke="#3B82F6" stroke-opacity="0.48" stroke-width="1.2"/>
+      <text x="63.5" y="20" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">Presence Cues</text>
+    </g>
+    <g transform="translate(630, 246)">
+      <rect width="135" height="30" rx="15" fill="#0F172A" fill-opacity="0.92" stroke="#3B82F6" stroke-opacity="0.48" stroke-width="1.2"/>
+      <text x="67.5" y="20" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">MCP 2026-07-28</text>
+    </g>
+    <g transform="translate(775, 246)">
+      <rect width="88" height="30" rx="15" fill="#0F172A" fill-opacity="0.92" stroke="#3B82F6" stroke-opacity="0.48" stroke-width="1.2"/>
+      <text x="44.0" y="20" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">v0.2.2</text>
+    </g>
+  </g>
+
+  <g opacity="0.28" stroke="url(#acc-mimeroom)" stroke-width="1.5" fill="none">
+    <path d="M 1150 0 L 1150 54 L 1204 108 L 1280 108"/>
+    <path d="M 1196 340 L 1196 282 L 1240 238 L 1280 238"/>
+    <circle cx="1204" cy="108" r="4" fill="#3B82F6"/>
+    <circle cx="1240" cy="238" r="4" fill="#A855F7"/>
+  </g>
 </svg>
