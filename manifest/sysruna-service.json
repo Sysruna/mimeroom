@@ -1,0 +1,30 @@
+{
+  "name": "mimeroom",
+  "service_urn": "urn:x-sysruna:service:mimeroom:v1",
+  "version": "0.2.2",
+  "contracts_version": "0.2.2",
+  "mcp_protocol_version": "2026-07-28",
+  "status": "public",
+  "layer": "collaboration",
+  "repository": "https://github.com/Sysruna/mimeroom",
+  "license": "Apache-2.0",
+  "summary": "Zero-GPU client-side VRM 1.0 viseme timeline generator, CC BY 4.0 asset attribution guard, and privacy-fuzzed spatial presence room with MCP 2026-07-28.",
+  "interfaces": [
+    "http",
+    "mcp"
+  ],
+  "healthPath": "/health",
+  "readyPath": "/ready",
+  "llmsPath": "/llms.txt",
+  "mcpEndpoint": "/mcp",
+  "authModes": [
+    "bearer",
+    "none"
+  ],
+  "mcpTools": [
+    "mimeroom_list_packs",
+    "mimeroom_visemes",
+    "mimeroom_update_presence"
+  ],
+  "homepage": "https://www.sysruna.com/oss/mimeroom"
+}
