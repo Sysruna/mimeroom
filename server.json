@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sysruna/mimeroom",
+  "title": "Sysruna mimeroom",
+  "description": "Zero-GPU client-side VRM 1.0 viseme timeline generator, CC BY 4.0 asset attribution guard, and...",
+  "version": "0.2.2",
+  "websiteUrl": "https://www.sysruna.com/oss/mimeroom",
+  "repository": {
+    "url": "https://github.com/Sysruna/mimeroom",
+    "source": "github",
+    "id": "1515945179"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "http://127.0.0.1:8804/mcp"
+    }
+  ]
+}
